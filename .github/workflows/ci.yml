@@ -30,7 +30,7 @@ jobs:
         uses: Swatinem/rust-cache@6323deb102c322ba6fcbdcafc7e3dddab59af2b6 # v2
 
       - name: Install tools (mise)
-        uses: jdx/mise-action@9b200bcecbfd6303e69a4a261b2e09e3757440a7 # v5
+        uses: jdx/mise-action@bc30249b41c81d3b2b854c6d75811b645312ae9f # v5
 
       - name: Format (rustfmt)
         run: cargo fmt --all --check
